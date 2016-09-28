@@ -34,7 +34,7 @@ Other than those points, feel free to add whatever is necessary to document the 
 As this documentation grows, it's important to try to keep a consistent style guideline, for easier readability. 
 
 * Sections should be `h2` size (prefix with `##`)
-* Sub-sections should be `h3` size (prefix with `###`)
+* Sub-sections should be `h3` size (prefix with `###`), and if they are a file name, make it an inline code block
 * Any code, keywords, etc. should be marked up as a code block (indent) or inline code (wrap with backticks) 
 * Avoid putting long code snippets in the documentation, as its prone to constant change, which then leads to having to update the documentation once more. Short, necessary code snippets should be fine. As a rule of thumb, it's generally better to try to explain with plain English and images. 
 * Diagrams/screenshot as necessary to make it easy to show what you are talking about
